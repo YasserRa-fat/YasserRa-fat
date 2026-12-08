@@ -1,0 +1,41 @@
+<svg class="plate-svg" viewBox="0 0 1200 540" role="img" aria-label="Hub diagram: three kinds of source data feed a central coordinator with specialist agent roles; outputs pass a human approval gate before delivery." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5b7cff"/>
+    <stop offset=".5" stop-color="#9d86ff"/>
+    <stop offset="1" stop-color="#f0b958"/>
+  </linearGradient>
+  <radialGradient id="plate-bg" cx="50%" cy="50%" r="75%">
+    <stop offset="0" stop-color="#7d7d7d"/>
+    <stop offset=".28" stop-color="#6c6c6c"/>
+    <stop offset=".60" stop-color="#585858"/>
+    <stop offset="1" stop-color="#454545"/>
+  </radialGradient>
+</defs>
+
+<style>
+text{font-family:monospace;fill:#f3f3f1;font-size:14px;letter-spacing:.02em}
+.lbl{fill:#fff;font-weight:500}
+.sub{fill:rgba(255,255,255,.74);font-size:12px}
+.dim{fill:rgba(255,255,255,.5)}
+.big{font-family:Georgia,serif;font-size:46px;fill:#fff;letter-spacing:0}
+.cap-l{fill:#fff;font-size:13px;letter-spacing:.16em;font-weight:500}
+.gate-l{fill:#f0b958;font-size:12px;letter-spacing:.22em}
+rect.n{fill:#08080a;stroke:rgba(255,255,255,.5);stroke-width:1}
+rect.cap{fill:#08080a;stroke:url(#rim);stroke-width:1.5}
+rect.sq{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.55);stroke-width:1}
+rect.core,circle.core{stroke:url(#rim);stroke-width:1.5}
+circle.core{fill:#08080a}
+rect.box-dash{fill:none;stroke:rgba(255,255,255,.55);stroke-dasharray:5 5}
+rect.slab{fill:#08080a;stroke:url(#rim);stroke-width:1.3}
+rect.gate{fill:rgba(240,185,88,.14);stroke:#f0b958}
+rect.chip{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.38)}
+rect.hotc{stroke:url(#rim)}
+.ln{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.3}
+.ln.hot{stroke:url(#rim);stroke-width:1.6}
+.ln.thin{stroke-width:1;stroke-opacity:.65}
+.ln.dash{stroke-dasharray:4 5;stroke-opacity:.7}
+.orbit{fill:none;stroke:rgba(255,255,255,.3);stroke-dasharray:2 6}
+.dot{fill:url(#rim)}
+</style>
+<rect x="0" y="0" width="1200" height="540" fill="url(#plate-bg)"/><path d="M600 282 L461 143" class="ln thin"/><path d="M600 282 L600 86" class="ln thin"/><path d="M600 282 L739 143" class="ln thin"/><path d="M600 282 L739 421" class="ln thin"/><path d="M600 282 L600 478" class="ln thin"/><path d="M600 282 L461 421" class="ln thin"/><circle cx="600" cy="282" r="196" class="orbit"/><circle cx="600" cy="282" r="92" class="n core"/><text x="600" y="268" text-anchor="middle" class="lbl" style="font-size:15px">COORDINATOR</text><text x="600" y="288" text-anchor="middle" class="sub">tool registry</text><text x="600" y="304" text-anchor="middle" class="sub">permissions · state</text><text x="600" y="328" text-anchor="middle" class="sub dim">+3 further roles</text><rect x="405" y="126" width="112" height="34" rx="0" class="n"/><text x="461" y="148" text-anchor="middle" class="lbl" style="font-size:12px">CASE</text><rect x="544" y="69" width="112" height="34" rx="0" class="n"/><text x="600" y="91" text-anchor="middle" class="lbl" style="font-size:12px">FINANCE</text><rect x="683" y="126" width="112" height="34" rx="0" class="n"/><text x="739" y="148" text-anchor="middle" class="lbl" style="font-size:12px">REPORTS</text><rect x="683" y="404" width="112" height="34" rx="0" class="n"/><text x="739" y="426" text-anchor="middle" class="lbl" style="font-size:12px">COMMS</text><rect x="544" y="461" width="112" height="34" rx="0" class="n"/><text x="600" y="483" text-anchor="middle" class="lbl" style="font-size:12px">PEOPLE</text><rect x="405" y="404" width="112" height="34" rx="0" class="n"/><text x="461" y="426" text-anchor="middle" class="lbl" style="font-size:12px">ADMIN</text><text x="40" y="82" text-anchor="start" class="sub">SOURCE DATA</text><rect x="40" y="118" width="230" height="66" rx="0" class="n"/><text x="155.0" y="156.0" text-anchor="middle" class="lbl" style="font-size:14px">CASE RECORDS</text><path d="M270 151 L508 252" class="ln thin"/><path d="M501.0 252.3 L508 252 L503.4 246.7" class="ln thin ah"/><rect x="40" y="218" width="230" height="66" rx="0" class="n"/><text x="155.0" y="256.0" text-anchor="middle" class="lbl" style="font-size:14px">BUSINESS BOARDS</text><path d="M270 251 L508 282" class="ln thin"/><path d="M501.4 284.2 L508 282 L502.1 278.2" class="ln thin ah"/><rect x="40" y="318" width="230" height="66" rx="0" class="n"/><text x="155.0" y="356.0" text-anchor="middle" class="lbl" style="font-size:14px">MESSAGES &amp; FILES</text><path d="M270 351 L508 312" class="ln thin"/><path d="M502.3 316.0 L508 312 L501.3 310.0" class="ln thin ah"/><rect x="905" y="108" width="16" height="340" rx="0" class="gate"/><text x="913" y="474" text-anchor="middle" class="gate-l" style="font-size:12px">HUMAN</text><text x="913" y="492" text-anchor="middle" class="gate-l" style="font-size:12px">APPROVAL</text><path d="M692 282 L903 282" class="ln hot"/><path d="M896.7 285.0 L903 282 L896.7 279.0" class="ln hot ah"/><text x="960" y="82" text-anchor="start" class="sub">REVIEWABLE OUTPUTS</text><path d="M921 222 L958 151" class="ln thin"/><path d="M957.8 158.0 L958 151 L952.4 155.2" class="ln thin ah"/><rect x="960" y="118" width="200" height="66" rx="0" class="n"/><text x="1060.0" y="156.0" text-anchor="middle" class="lbl" style="font-size:14px">VERIFIED REPORTS</text><path d="M921 282 L958 251" class="ln thin"/><path d="M955.1 257.4 L958 251 L951.2 252.7" class="ln thin ah"/><rect x="960" y="218" width="200" height="66" rx="0" class="n"/><text x="1060.0" y="256.0" text-anchor="middle" class="lbl" style="font-size:14px">DRAFT ACTIONS</text><path d="M921 342 L958 351" class="ln thin"/><path d="M951.2 352.5 L958 351 L952.6 346.6" class="ln thin ah"/><rect x="960" y="318" width="200" height="66" rx="0" class="n"/><text x="1060.0" y="356.0" text-anchor="middle" class="lbl" style="font-size:14px">TEAM BRIEFINGS</text><text x="40" y="520" text-anchor="start" class="sub">NOTHING LEAVES WITHOUT A PERSON SAYING YES.</text></svg>

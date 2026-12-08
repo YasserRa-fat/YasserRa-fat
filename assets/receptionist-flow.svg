@@ -1,0 +1,41 @@
+<svg class="plate-svg" viewBox="0 0 1200 480" role="img" aria-label="Flow diagram: a customer message is understood, missing details are gathered, availability is checked and the request is saved; uncertain cases escalate to staff." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5b7cff"/>
+    <stop offset=".5" stop-color="#9d86ff"/>
+    <stop offset="1" stop-color="#f0b958"/>
+  </linearGradient>
+  <radialGradient id="plate-bg" cx="50%" cy="50%" r="75%">
+    <stop offset="0" stop-color="#7d7d7d"/>
+    <stop offset=".28" stop-color="#6c6c6c"/>
+    <stop offset=".60" stop-color="#585858"/>
+    <stop offset="1" stop-color="#454545"/>
+  </radialGradient>
+</defs>
+
+<style>
+text{font-family:monospace;fill:#f3f3f1;font-size:14px;letter-spacing:.02em}
+.lbl{fill:#fff;font-weight:500}
+.sub{fill:rgba(255,255,255,.74);font-size:12px}
+.dim{fill:rgba(255,255,255,.5)}
+.big{font-family:Georgia,serif;font-size:46px;fill:#fff;letter-spacing:0}
+.cap-l{fill:#fff;font-size:13px;letter-spacing:.16em;font-weight:500}
+.gate-l{fill:#f0b958;font-size:12px;letter-spacing:.22em}
+rect.n{fill:#08080a;stroke:rgba(255,255,255,.5);stroke-width:1}
+rect.cap{fill:#08080a;stroke:url(#rim);stroke-width:1.5}
+rect.sq{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.55);stroke-width:1}
+rect.core,circle.core{stroke:url(#rim);stroke-width:1.5}
+circle.core{fill:#08080a}
+rect.box-dash{fill:none;stroke:rgba(255,255,255,.55);stroke-dasharray:5 5}
+rect.slab{fill:#08080a;stroke:url(#rim);stroke-width:1.3}
+rect.gate{fill:rgba(240,185,88,.14);stroke:#f0b958}
+rect.chip{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.38)}
+rect.hotc{stroke:url(#rim)}
+.ln{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.3}
+.ln.hot{stroke:url(#rim);stroke-width:1.6}
+.ln.thin{stroke-width:1;stroke-opacity:.65}
+.ln.dash{stroke-dasharray:4 5;stroke-opacity:.7}
+.orbit{fill:none;stroke:rgba(255,255,255,.3);stroke-dasharray:2 6}
+.dot{fill:url(#rim)}
+</style>
+<rect x="0" y="0" width="1200" height="480" fill="url(#plate-bg)"/><rect x="40" y="30" width="1120" height="64" rx="0" class="box-dash"/><text x="60" y="58" text-anchor="start" class="lbl" style="font-size:13px">BUSINESS PROFILE</text><text x="60" y="78" text-anchor="start" class="sub">services · FAQs · opening hours · appointment types</text><rect x="40" y="160" width="190" height="84" rx="0" class="n"/><text x="135.0" y="199.0" text-anchor="middle" class="lbl" style="font-size:13px">MESSAGE IN</text><text x="135.0" y="217.0" text-anchor="middle" class="sub">a customer asks</text><path d="M135 94 L135 160" class="ln dash"/><path d="M230 202 L272 202" class="ln hot"/><path d="M265.7 205.0 L272 202 L265.7 199.0" class="ln hot ah"/><rect x="272" y="160" width="190" height="84" rx="0" class="n core"/><text x="367.0" y="199.0" text-anchor="middle" class="lbl" style="font-size:13px">UNDERSTAND</text><text x="367.0" y="217.0" text-anchor="middle" class="sub">what do they want?</text><path d="M368 94 L368 160" class="ln dash"/><path d="M462 202 L505 202" class="ln hot"/><path d="M498.7 205.0 L505 202 L498.7 199.0" class="ln hot ah"/><rect x="505" y="160" width="190" height="84" rx="0" class="n"/><text x="600.0" y="199.0" text-anchor="middle" class="lbl" style="font-size:13px">GATHER DETAILS</text><text x="600.0" y="217.0" text-anchor="middle" class="sub">ask what is missing</text><path d="M600 94 L600 160" class="ln dash"/><path d="M695 202 L738 202" class="ln hot"/><path d="M731.7 205.0 L738 202 L731.7 199.0" class="ln hot ah"/><rect x="738" y="160" width="190" height="84" rx="0" class="n"/><text x="833.0" y="199.0" text-anchor="middle" class="lbl" style="font-size:13px">CHECK AVAILABILITY</text><text x="833.0" y="217.0" text-anchor="middle" class="sub">validate the slot</text><path d="M832 94 L832 160" class="ln dash"/><path d="M928 202 L970 202" class="ln hot"/><path d="M963.7 205.0 L970 202 L963.7 199.0" class="ln hot ah"/><rect x="970" y="160" width="190" height="84" rx="0" class="n"/><text x="1065.0" y="199.0" text-anchor="middle" class="lbl" style="font-size:13px">SAVE REQUEST</text><text x="1065.0" y="217.0" text-anchor="middle" class="sub">persist the booking</text><path d="M1065 94 L1065 160" class="ln dash"/><path d="M368 244 L368 318" class="ln hot"/><path d="M600 244 L600 318" class="ln hot"/><rect x="262" y="318" width="480" height="64" rx="0" class="sq"/><text x="502.0" y="347.0" text-anchor="middle" class="lbl" style="font-size:14px">ESCALATE TO STAFF</text><text x="502.0" y="365.0" text-anchor="middle" class="sub">uncertain or complex interactions leave the bot</text><rect x="40" y="414" width="1120" height="40" rx="0" class="slab"/><text x="600" y="439" text-anchor="middle" class="lbl" style="font-size:12px">CONVERSATION HISTORY · BOOKING WORKFLOW · OPERATIONAL VISIBILITY</text></svg>

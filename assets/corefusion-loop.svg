@@ -1,0 +1,41 @@
+<svg class="plate-svg" viewBox="0 0 1200 570" role="img" aria-label="Two-plane diagram: the agent loop of inspect, plan, edit, execute and verify sits above an executor of bounded primitives, which in turn runs isolated sandboxes." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5b7cff"/>
+    <stop offset=".5" stop-color="#9d86ff"/>
+    <stop offset="1" stop-color="#f0b958"/>
+  </linearGradient>
+  <radialGradient id="plate-bg" cx="50%" cy="50%" r="75%">
+    <stop offset="0" stop-color="#7d7d7d"/>
+    <stop offset=".28" stop-color="#6c6c6c"/>
+    <stop offset=".60" stop-color="#585858"/>
+    <stop offset="1" stop-color="#454545"/>
+  </radialGradient>
+</defs>
+
+<style>
+text{font-family:monospace;fill:#f3f3f1;font-size:14px;letter-spacing:.02em}
+.lbl{fill:#fff;font-weight:500}
+.sub{fill:rgba(255,255,255,.74);font-size:12px}
+.dim{fill:rgba(255,255,255,.5)}
+.big{font-family:Georgia,serif;font-size:46px;fill:#fff;letter-spacing:0}
+.cap-l{fill:#fff;font-size:13px;letter-spacing:.16em;font-weight:500}
+.gate-l{fill:#f0b958;font-size:12px;letter-spacing:.22em}
+rect.n{fill:#08080a;stroke:rgba(255,255,255,.5);stroke-width:1}
+rect.cap{fill:#08080a;stroke:url(#rim);stroke-width:1.5}
+rect.sq{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.55);stroke-width:1}
+rect.core,circle.core{stroke:url(#rim);stroke-width:1.5}
+circle.core{fill:#08080a}
+rect.box-dash{fill:none;stroke:rgba(255,255,255,.55);stroke-dasharray:5 5}
+rect.slab{fill:#08080a;stroke:url(#rim);stroke-width:1.3}
+rect.gate{fill:rgba(240,185,88,.14);stroke:#f0b958}
+rect.chip{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.38)}
+rect.hotc{stroke:url(#rim)}
+.ln{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.3}
+.ln.hot{stroke:url(#rim);stroke-width:1.6}
+.ln.thin{stroke-width:1;stroke-opacity:.65}
+.ln.dash{stroke-dasharray:4 5;stroke-opacity:.7}
+.orbit{fill:none;stroke:rgba(255,255,255,.3);stroke-dasharray:2 6}
+.dot{fill:url(#rim)}
+</style>
+<rect x="0" y="0" width="1200" height="570" fill="url(#plate-bg)"/><rect x="40" y="70" width="1120" height="112" rx="56" class="cap"/><circle cx="133" cy="126" r="5" class="dot"/><text x="133" y="160" text-anchor="middle" class="lbl">INSPECT</text><path d="M157 126 L296 126" class="ln"/><path d="M289.7 129.0 L296 126 L289.7 123.0" class="ln ah"/><circle cx="320" cy="126" r="5" class="dot"/><text x="320" y="160" text-anchor="middle" class="lbl">PLAN</text><path d="M344 126 L483 126" class="ln"/><path d="M476.4 129.0 L483 126 L476.4 123.0" class="ln ah"/><circle cx="507" cy="126" r="5" class="dot"/><text x="507" y="160" text-anchor="middle" class="lbl">EDIT</text><path d="M531 126 L669 126" class="ln"/><path d="M663.0 129.0 L669 126 L663.0 123.0" class="ln ah"/><circle cx="693" cy="126" r="5" class="dot"/><text x="693" y="160" text-anchor="middle" class="lbl">EXECUTE</text><path d="M717 126 L856 126" class="ln"/><path d="M849.7 129.0 L856 126 L849.7 123.0" class="ln ah"/><circle cx="880" cy="126" r="5" class="dot"/><text x="880" y="160" text-anchor="middle" class="lbl">VERIFY</text><text x="1067" y="126" text-anchor="middle" class="lbl" style="font-size:26px">↺</text><text x="1067" y="160" text-anchor="middle" class="lbl">ITERATE</text><path d="M880 70 C880 14 133 14 133 66" class="ln hot"/><text x="600" y="30" text-anchor="middle" class="cap-l">THE LOOP BELONGS TO THE AGENT</text><text x="40" y="210" text-anchor="start" class="sub">AGENT — OWNS DECISIONS AND THE TOOL LOOP</text><path d="M133 230 L133 268" class="ln dash"/><path d="M320 230 L320 268" class="ln dash"/><path d="M507 230 L507 268" class="ln dash"/><path d="M693 230 L693 268" class="ln dash"/><path d="M880 230 L880 268" class="ln dash"/><path d="M1067 230 L1067 268" class="ln dash"/><rect x="40" y="268" width="1120" height="112" rx="0" class="sq"/><text x="54" y="292" text-anchor="start" class="sub">EXECUTOR — BOUNDED, REUSABLE PRIMITIVES</text><rect x="53" y="304" width="160" height="58" rx="0" class="n"/><text x="133.33333333333331" y="330.0" text-anchor="middle" class="lbl" style="font-size:14px">REPOSITORY</text><text x="133.33333333333331" y="348.0" text-anchor="middle" class="sub">INTELLIGENCE</text><rect x="240" y="304" width="160" height="58" rx="0" class="n"/><text x="320.0" y="330.0" text-anchor="middle" class="lbl" style="font-size:14px">SCOPED</text><text x="320.0" y="348.0" text-anchor="middle" class="sub">MEMORY</text><rect x="427" y="304" width="160" height="58" rx="0" class="n"/><text x="506.66666666666663" y="330.0" text-anchor="middle" class="lbl" style="font-size:14px">VERSIONED</text><text x="506.66666666666663" y="348.0" text-anchor="middle" class="sub">FILES</text><rect x="613" y="304" width="160" height="58" rx="0" class="n"/><text x="693.3333333333333" y="330.0" text-anchor="middle" class="lbl" style="font-size:14px">SANDBOX</text><text x="693.3333333333333" y="348.0" text-anchor="middle" class="sub">LIFECYCLE</text><rect x="800" y="304" width="160" height="58" rx="0" class="n"/><text x="880.0" y="330.0" text-anchor="middle" class="lbl" style="font-size:14px">APPROVAL</text><text x="880.0" y="348.0" text-anchor="middle" class="sub">GATES</text><rect x="987" y="304" width="160" height="58" rx="0" class="n"/><text x="1066.6666666666665" y="330.0" text-anchor="middle" class="lbl" style="font-size:14px">REAL-TIME</text><text x="1066.6666666666665" y="348.0" text-anchor="middle" class="sub">EVENTS</text><rect x="40" y="396" width="1120" height="36" rx="0" class="n"/><text x="600" y="419" text-anchor="middle" class="lbl" style="font-size:12px">MCP INTEGRATIONS · EXTERNAL TOOLS REACHED THROUGH THE SAME EXECUTOR</text><rect x="40" y="462" width="360" height="56" rx="0" class="box-dash"/><text x="220" y="495" text-anchor="middle" class="lbl" style="font-size:13px">ISOLATED SANDBOX</text><rect x="420" y="462" width="360" height="56" rx="0" class="box-dash"/><text x="600" y="495" text-anchor="middle" class="lbl" style="font-size:13px">ISOLATED SANDBOX</text><rect x="800" y="462" width="360" height="56" rx="0" class="box-dash"/><text x="980" y="495" text-anchor="middle" class="lbl" style="font-size:13px">ISOLATED SANDBOX</text><text x="40" y="550" text-anchor="start" class="sub">NOTHING IN THE EXECUTOR ASSUMES A LANGUAGE OR A FRAMEWORK.</text></svg>

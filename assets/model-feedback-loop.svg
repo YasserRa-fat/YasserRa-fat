@@ -1,0 +1,41 @@
+<svg class="plate-svg" viewBox="0 0 1200 545" role="img" aria-label="Cycle diagram: expert feedback, preference data, post-training, coding benchmarks and an evaluation signal feed each other around a centre labelled signal quality." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5b7cff"/>
+    <stop offset=".5" stop-color="#9d86ff"/>
+    <stop offset="1" stop-color="#f0b958"/>
+  </linearGradient>
+  <radialGradient id="plate-bg" cx="50%" cy="50%" r="75%">
+    <stop offset="0" stop-color="#7d7d7d"/>
+    <stop offset=".28" stop-color="#6c6c6c"/>
+    <stop offset=".60" stop-color="#585858"/>
+    <stop offset="1" stop-color="#454545"/>
+  </radialGradient>
+</defs>
+
+<style>
+text{font-family:monospace;fill:#f3f3f1;font-size:14px;letter-spacing:.02em}
+.lbl{fill:#fff;font-weight:500}
+.sub{fill:rgba(255,255,255,.74);font-size:12px}
+.dim{fill:rgba(255,255,255,.5)}
+.big{font-family:Georgia,serif;font-size:46px;fill:#fff;letter-spacing:0}
+.cap-l{fill:#fff;font-size:13px;letter-spacing:.16em;font-weight:500}
+.gate-l{fill:#f0b958;font-size:12px;letter-spacing:.22em}
+rect.n{fill:#08080a;stroke:rgba(255,255,255,.5);stroke-width:1}
+rect.cap{fill:#08080a;stroke:url(#rim);stroke-width:1.5}
+rect.sq{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.55);stroke-width:1}
+rect.core,circle.core{stroke:url(#rim);stroke-width:1.5}
+circle.core{fill:#08080a}
+rect.box-dash{fill:none;stroke:rgba(255,255,255,.55);stroke-dasharray:5 5}
+rect.slab{fill:#08080a;stroke:url(#rim);stroke-width:1.3}
+rect.gate{fill:rgba(240,185,88,.14);stroke:#f0b958}
+rect.chip{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.38)}
+rect.hotc{stroke:url(#rim)}
+.ln{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.3}
+.ln.hot{stroke:url(#rim);stroke-width:1.6}
+.ln.thin{stroke-width:1;stroke-opacity:.65}
+.ln.dash{stroke-dasharray:4 5;stroke-opacity:.7}
+.orbit{fill:none;stroke:rgba(255,255,255,.3);stroke-dasharray:2 6}
+.dot{fill:url(#rim)}
+</style>
+<rect x="0" y="0" width="1200" height="545" fill="url(#plate-bg)"/><circle cx="600" cy="262" r="200" class="orbit"/><path d="M710 95 L725 105" class="ln hot"/><path d="M717.9 104.2 L725 105 L721.5 99.3" class="ln hot ah"/><path d="M793 315 L787 332" class="ln hot"/><path d="M786.5 325.4 L787 332 L792.3 327.3" class="ln hot ah"/><path d="M609 462 L591 462" class="ln hot"/><path d="M597.3 459.0 L591 462 L597.3 465.0" class="ln hot ah"/><path d="M413 332 L407 315" class="ln hot"/><path d="M411.9 320.3 L407 315 L406.1 322.2" class="ln hot ah"/><path d="M475 105 L490 95" class="ln hot"/><path d="M486.4 101.1 L490 95 L482.8 96.1" class="ln hot ah"/><rect x="505" y="35" width="190" height="54" rx="0" class="n"/><text x="600.0" y="59.0" text-anchor="middle" class="lbl" style="font-size:13px">EXPERT FEEDBACK</text><text x="600.0" y="77.0" text-anchor="middle" class="sub">domain reviewers</text><rect x="695" y="173" width="190" height="54" rx="0" class="n"/><text x="790.0" y="197.0" text-anchor="middle" class="lbl" style="font-size:13px">PREFERENCE DATA</text><text x="790.0" y="215.0" text-anchor="middle" class="sub">RLHF · DPO · SFT</text><rect x="623" y="397" width="190" height="54" rx="0" class="n"/><text x="718.0" y="421.0" text-anchor="middle" class="lbl" style="font-size:13px">POST-TRAINING</text><text x="718.0" y="439.0" text-anchor="middle" class="sub">behavior shaped</text><rect x="387" y="397" width="190" height="54" rx="0" class="n"/><text x="482.0" y="421.0" text-anchor="middle" class="lbl" style="font-size:13px">CODING BENCHMARKS</text><text x="482.0" y="439.0" text-anchor="middle" class="sub">tool use · repo context</text><rect x="315" y="173" width="190" height="54" rx="0" class="n core"/><text x="410.0" y="197.0" text-anchor="middle" class="lbl" style="font-size:13px">EVALUATION SIGNAL</text><text x="410.0" y="215.0" text-anchor="middle" class="sub">is it trustworthy?</text><text x="600" y="258" text-anchor="middle" class="big" style="font-size:38px">SIGNAL</text><text x="600" y="294" text-anchor="middle" class="big" style="font-size:38px">QUALITY</text><text x="40" y="120" text-anchor="start" class="cap-l">ALIGNERR</text><text x="40" y="148" text-anchor="start" class="sub">CLAUDE CODE BEHAVIOR</text><text x="40" y="172" text-anchor="start" class="sub">MULTI-STEP REASONING</text><text x="40" y="196" text-anchor="start" class="sub">TOOL-USE RELIABILITY</text><text x="40" y="220" text-anchor="start" class="sub">REPOSITORY-LEVEL CONTEXT</text><text x="1160" y="120" text-anchor="end" class="cap-l">G2i</text><text x="1160" y="148" text-anchor="end" class="sub">DISTRIBUTED EXPERT PROGRAMS</text><text x="1160" y="172" text-anchor="end" class="sub">CURATION &amp; ANNOTATION QUALITY</text><text x="1160" y="196" text-anchor="end" class="sub">BENCHMARK CAMPAIGNS</text><text x="1160" y="220" text-anchor="end" class="sub">EVALUATION OPERATIONS</text><text x="600" y="520" text-anchor="middle" class="sub">A PLAUSIBLE ANSWER IS NOT A SIGNAL. THE LOOP IS ONLY AS GOOD AS WHAT IT MEASURES.</text></svg>

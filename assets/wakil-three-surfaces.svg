@@ -1,0 +1,41 @@
+<svg class="plate-svg" viewBox="0 0 1200 600" role="img" aria-label="Layered diagram: three product surfaces sit above a single controlled executor, fed by an agent service, over a row-level-secured PostgreSQL database with provider adapters." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5b7cff"/>
+    <stop offset=".5" stop-color="#9d86ff"/>
+    <stop offset="1" stop-color="#f0b958"/>
+  </linearGradient>
+  <radialGradient id="plate-bg" cx="50%" cy="50%" r="75%">
+    <stop offset="0" stop-color="#7d7d7d"/>
+    <stop offset=".28" stop-color="#6c6c6c"/>
+    <stop offset=".60" stop-color="#585858"/>
+    <stop offset="1" stop-color="#454545"/>
+  </radialGradient>
+</defs>
+
+<style>
+text{font-family:monospace;fill:#f3f3f1;font-size:14px;letter-spacing:.02em}
+.lbl{fill:#fff;font-weight:500}
+.sub{fill:rgba(255,255,255,.74);font-size:12px}
+.dim{fill:rgba(255,255,255,.5)}
+.big{font-family:Georgia,serif;font-size:46px;fill:#fff;letter-spacing:0}
+.cap-l{fill:#fff;font-size:13px;letter-spacing:.16em;font-weight:500}
+.gate-l{fill:#f0b958;font-size:12px;letter-spacing:.22em}
+rect.n{fill:#08080a;stroke:rgba(255,255,255,.5);stroke-width:1}
+rect.cap{fill:#08080a;stroke:url(#rim);stroke-width:1.5}
+rect.sq{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.55);stroke-width:1}
+rect.core,circle.core{stroke:url(#rim);stroke-width:1.5}
+circle.core{fill:#08080a}
+rect.box-dash{fill:none;stroke:rgba(255,255,255,.55);stroke-dasharray:5 5}
+rect.slab{fill:#08080a;stroke:url(#rim);stroke-width:1.3}
+rect.gate{fill:rgba(240,185,88,.14);stroke:#f0b958}
+rect.chip{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.38)}
+rect.hotc{stroke:url(#rim)}
+.ln{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.3}
+.ln.hot{stroke:url(#rim);stroke-width:1.6}
+.ln.thin{stroke-width:1;stroke-opacity:.65}
+.ln.dash{stroke-dasharray:4 5;stroke-opacity:.7}
+.orbit{fill:none;stroke:rgba(255,255,255,.3);stroke-dasharray:2 6}
+.dot{fill:url(#rim)}
+</style>
+<rect x="0" y="0" width="1200" height="600" fill="url(#plate-bg)"/><rect x="40" y="36" width="340" height="138" rx="0" class="n"/><text x="60" y="70" text-anchor="start" class="lbl" style="font-size:14px">CUSTOMER STOREFRONT</text><path d="M60 84 L360 84" class="ln thin"/><text x="60" y="112" text-anchor="start" class="sub">Arabic · RTL · EGP</text><text x="60" y="136" text-anchor="start" class="sub">browse → cart → checkout</text><text x="60" y="160" text-anchor="start" class="sub dim">OWN BRAND · OWN DATA</text><path d="M340 174 L340 262" class="ln hot"/><path d="M337.0 255.7 L340 262 L343.0 255.7" class="ln hot ah"/><rect x="430" y="36" width="340" height="138" rx="0" class="n"/><text x="450" y="70" text-anchor="start" class="lbl" style="font-size:14px">MERCHANT WORKSPACE</text><path d="M450 84 L750 84" class="ln thin"/><text x="450" y="112" text-anchor="start" class="sub">catalog · orders · stock</text><text x="450" y="136" text-anchor="start" class="sub">marketing · delivery · support</text><text x="450" y="160" text-anchor="start" class="sub dim">OWN BRAND · OWN DATA</text><path d="M600 174 L600 262" class="ln hot"/><path d="M597.0 255.7 L600 262 L603.0 255.7" class="ln hot ah"/><rect x="820" y="36" width="340" height="138" rx="0" class="n"/><text x="840" y="70" text-anchor="start" class="lbl" style="font-size:14px">PLATFORM OWNER CONSOLE</text><path d="M840 84 L1140 84" class="ln thin"/><text x="840" y="112" text-anchor="start" class="sub">tenants · plans · payouts</text><text x="840" y="136" text-anchor="start" class="sub">audit · costs · governance</text><text x="840" y="160" text-anchor="start" class="sub dim">OWN BRAND · OWN DATA</text><path d="M990 174 L990 262" class="ln hot"/><path d="M987.0 255.7 L990 262 L993.0 255.7" class="ln hot ah"/><rect x="40" y="262" width="250" height="112" rx="0" class="cap"/><text x="165" y="300" text-anchor="middle" class="lbl" style="font-size:14px">AGENT SERVICE</text><text x="165" y="324" text-anchor="middle" class="sub">reads live data</text><text x="165" y="342" text-anchor="middle" class="sub">drafts typed proposals</text><path d="M290 318 L322 318" class="ln hot"/><path d="M315.7 321.0 L322 318 L315.7 315.0" class="ln hot ah"/><rect x="322" y="262" width="838" height="112" rx="0" class="sq core"/><text x="342" y="290" text-anchor="start" class="lbl" style="font-size:14px">SINGLE CONTROLLED EXECUTOR — THE ONLY WRITE PATH</text><rect x="342" y="306" width="108" height="30" rx="0" class="chip"/><text x="396.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">SCHEMA</text><rect x="458" y="306" width="108" height="30" rx="0" class="chip"/><text x="512.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">ACTION CATALOGUE</text><rect x="574" y="306" width="108" height="30" rx="0" class="chip"/><text x="628.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">SCOPEGATE</text><rect x="690" y="306" width="108" height="30" rx="0" class="chip"/><text x="744.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">PERMISSIONS</text><rect x="806" y="306" width="108" height="30" rx="0" class="chip"/><text x="860.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">BUDGETS</text><rect x="922" y="306" width="108" height="30" rx="0" class="chip"/><text x="976.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">IDEMPOTENCY</text><rect x="1038" y="306" width="108" height="30" rx="0" class="chip hotc"/><text x="1092.0" y="326" text-anchor="middle" class="sub" style="font-size:10px">AUDIT</text><text x="342" y="358" text-anchor="start" class="sub dim">every side effect is checked, then written to a hash-chained audit trail</text><path d="M740 374 L740 430" class="ln hot"/><path d="M737.0 423.7 L740 430 L743.0 423.7" class="ln hot ah"/><rect x="40" y="430" width="1120" height="76" rx="0" class="slab"/><text x="600" y="464" text-anchor="middle" class="lbl" style="font-size:15px">POSTGRESQL · FORCED ROW-LEVEL SECURITY</text><text x="600" y="488" text-anchor="middle" class="sub">tenant context set per transaction · application role has no bypass</text><text x="40" y="538" text-anchor="start" class="sub">ADAPTERS</text><rect x="130" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="189" y="540" text-anchor="middle" class="sub" style="font-size:10px">PAYMENT</text><rect x="258" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="317" y="540" text-anchor="middle" class="sub" style="font-size:10px">COURIER</text><rect x="386" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="445" y="540" text-anchor="middle" class="sub" style="font-size:10px">GEOCODING</text><rect x="514" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="573" y="540" text-anchor="middle" class="sub" style="font-size:10px">ADS</text><rect x="642" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="701" y="540" text-anchor="middle" class="sub" style="font-size:10px">LEAD DATA</text><rect x="770" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="829" y="540" text-anchor="middle" class="sub" style="font-size:10px">EMAIL</text><rect x="898" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="957" y="540" text-anchor="middle" class="sub" style="font-size:10px">WHATSAPP</text><rect x="1026" y="520" width="118" height="30" rx="0" class="box-dash"/><text x="1085" y="540" text-anchor="middle" class="sub" style="font-size:10px">E-INVOICING</text><text x="40" y="580" text-anchor="start" class="sub">THREE SURFACES, ONE DATABASE, ONE PLACE WHERE THINGS ARE ALLOWED TO CHANGE.</text></svg>

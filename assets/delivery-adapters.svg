@@ -1,0 +1,41 @@
+<svg class="plate-svg" viewBox="0 0 1200 310" role="img" aria-label="Fork diagram: one canonical order lifecycle feeds either a third-party courier adapter or an in-house fleet adapter, with automatic fallback." xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0" stop-color="#5b7cff"/>
+    <stop offset=".5" stop-color="#9d86ff"/>
+    <stop offset="1" stop-color="#f0b958"/>
+  </linearGradient>
+  <radialGradient id="plate-bg" cx="50%" cy="50%" r="75%">
+    <stop offset="0" stop-color="#7d7d7d"/>
+    <stop offset=".28" stop-color="#6c6c6c"/>
+    <stop offset=".60" stop-color="#585858"/>
+    <stop offset="1" stop-color="#454545"/>
+  </radialGradient>
+</defs>
+
+<style>
+text{font-family:monospace;fill:#f3f3f1;font-size:14px;letter-spacing:.02em}
+.lbl{fill:#fff;font-weight:500}
+.sub{fill:rgba(255,255,255,.74);font-size:12px}
+.dim{fill:rgba(255,255,255,.5)}
+.big{font-family:Georgia,serif;font-size:46px;fill:#fff;letter-spacing:0}
+.cap-l{fill:#fff;font-size:13px;letter-spacing:.16em;font-weight:500}
+.gate-l{fill:#f0b958;font-size:12px;letter-spacing:.22em}
+rect.n{fill:#08080a;stroke:rgba(255,255,255,.5);stroke-width:1}
+rect.cap{fill:#08080a;stroke:url(#rim);stroke-width:1.5}
+rect.sq{fill:rgba(0,0,0,.3);stroke:rgba(255,255,255,.55);stroke-width:1}
+rect.core,circle.core{stroke:url(#rim);stroke-width:1.5}
+circle.core{fill:#08080a}
+rect.box-dash{fill:none;stroke:rgba(255,255,255,.55);stroke-dasharray:5 5}
+rect.slab{fill:#08080a;stroke:url(#rim);stroke-width:1.3}
+rect.gate{fill:rgba(240,185,88,.14);stroke:#f0b958}
+rect.chip{fill:rgba(255,255,255,.06);stroke:rgba(255,255,255,.38)}
+rect.hotc{stroke:url(#rim)}
+.ln{fill:none;stroke:rgba(255,255,255,.75);stroke-width:1.3}
+.ln.hot{stroke:url(#rim);stroke-width:1.6}
+.ln.thin{stroke-width:1;stroke-opacity:.65}
+.ln.dash{stroke-dasharray:4 5;stroke-opacity:.7}
+.orbit{fill:none;stroke:rgba(255,255,255,.3);stroke-dasharray:2 6}
+.dot{fill:url(#rim)}
+</style>
+<rect x="0" y="0" width="1200" height="310" fill="url(#plate-bg)"/><rect x="40" y="90" width="300" height="130" rx="0" class="n core"/><text x="190" y="128" text-anchor="middle" class="lbl" style="font-size:14px">ONE CANONICAL ORDER</text><text x="190" y="156" text-anchor="middle" class="sub">pending → confirmed → processing</text><text x="190" y="174" text-anchor="middle" class="sub">→ shipped → delivered</text><text x="190" y="198" text-anchor="middle" class="sub dim" style="font-size:10px">COD: pending → collected → remitted → reconciled</text><path d="M340 155 C420 155 420 70 500 70" class="ln hot"/><path d="M340 155 C420 155 420 240 500 240" class="ln hot"/><rect x="500" y="24" width="330" height="92" rx="0" class="n"/><text x="520" y="54" text-anchor="start" class="lbl" style="font-size:15px">BostaAdapter</text><text x="520" y="76" text-anchor="start" class="sub">THIRD-PARTY · carrier owns last-mile GPS</text><text x="520" y="96" text-anchor="start" class="sub dim">AWB + label · verified carrier events</text><rect x="500" y="194" width="330" height="92" rx="0" class="n"/><text x="520" y="224" text-anchor="start" class="lbl" style="font-size:15px">InHouseFleetAdapter</text><text x="520" y="246" text-anchor="start" class="sub">IN-HOUSE · Driver Console, live location</text><text x="520" y="266" text-anchor="start" class="sub dim">cash: driver → merchant → remittance record</text><path d="M830 70 L900 70" class="ln thin"/><path d="M830 240 L900 240" class="ln thin"/><rect x="900" y="24" width="260" height="92" rx="0" class="sq"/><text x="1030" y="62" text-anchor="middle" class="lbl" style="font-size:13px">STATUS TIMELINE</text><text x="1030" y="84" text-anchor="middle" class="sub">carrier tracking path</text><rect x="900" y="194" width="260" height="92" rx="0" class="sq"/><text x="1030" y="232" text-anchor="middle" class="lbl" style="font-size:13px">LIVE MAP + SSE</text><text x="1030" y="254" text-anchor="middle" class="sub">active delivery only</text><path d="M500 155 L830 155" class="ln dash"/><text x="665" y="148" text-anchor="middle" class="sub dim" style="font-size:10px">zone cannot be served in-house → fall back + ops alert</text></svg>
