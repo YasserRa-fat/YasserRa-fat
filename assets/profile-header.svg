@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="470" viewBox="0 0 1440 470" role="img" aria-labelledby="title desc">
+<title id="title">Yasser Raafat — AI Systems Engineer</title>
+<desc id="desc">Editorial black and charcoal portfolio banner with oversized white serif lettering, precise monospaced annotations, and blue, violet and amber accents.</desc>
+<defs>
+  <radialGradient id="field" cx="50%" cy="28%" r="86%"><stop offset="0" stop-color="#454546"/><stop offset=".44" stop-color="#222224"/><stop offset="1" stop-color="#08080a"/></radialGradient>
+  <linearGradient id="rim" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5b7cff"/><stop offset=".52" stop-color="#9d86ff"/><stop offset="1" stop-color="#f0b958"/></linearGradient>
+  <linearGradient id="warm" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7f9bff"/><stop offset="1" stop-color="#f0b958"/></linearGradient>
+  <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".45" fill="#fff" opacity=".12"/></pattern>
+  <filter id="soft"><feGaussianBlur stdDeviation="26"/></filter>
+</defs>
+<rect width="1440" height="470" fill="#08080a"/>
+<rect width="1440" height="470" fill="url(#field)"/>
+<ellipse cx="720" cy="188" rx="500" ry="165" fill="#77777a" opacity=".10" filter="url(#soft)"/>
+<rect width="1440" height="470" fill="url(#grain)" opacity=".24"/>
+<rect x="0" y="0" width="1440" height="3" fill="url(#rim)"/>
+<g fill="none" stroke="#fff" stroke-opacity=".36" stroke-width="1">
+  <path d="M34 54h54M34 54v30M1406 54h-54M1406 54v30"/>
+  <path d="M34 420h54M34 420v-30M1406 420h-54M1406 420v-30" stroke-opacity=".20"/>
+  <path d="M34 365H1406" stroke-opacity=".16"/>
+</g>
+<g font-family="monospace" font-size="13" letter-spacing="2.2" fill="#f6f6f4">
+  <text x="66" y="94">AVAILABLE WORLDWIDE</text>
+  <text x="1374" y="94" text-anchor="end">CURRENTLY IN CAIRO</text>
+  <text x="66" y="392" fill="#bcbcbf">YASSER RAAFAT</text>
+  <text x="1090" y="392" fill="#bcbcbf">FOUNDER OF <tspan fill="#f0b958">COREFUSION</tspan></text>
+</g>
+<g font-family="serif" fill="#f6f6f4" text-anchor="middle">
+  <text x="720" y="194" font-size="120" letter-spacing="-2.8">AI SYSTEMS</text>
+  <text x="720" y="302" font-size="120" letter-spacing="-2.8">ENGINEER</text>
+</g>
+<text x="1080" y="265" fill="#f0b958" font-family="cursive" font-size="48" font-style="italic" opacity=".92">by design</text>
+<rect x="675" y="329" width="90" height="3" rx="1.5" fill="url(#rim)"/>
+<text x="720" y="358" fill="#dedee0" text-anchor="middle" font-family="monospace" font-size="13" letter-spacing="1.4">AGENTIC SYSTEMS, MODEL BEHAVIOR &amp; SOFTWARE ARCHITECTURE — BUILT TO WORK IN THE REAL WORLD.</text>
+<g fill="#fff" font-family="monospace" font-size="10" letter-spacing="1.8">
+  <text x="66" y="445" opacity=".48">PORTFOLIO / SELECTED ENGINEERING WORK</text>
+  <text x="1374" y="445" text-anchor="end" opacity=".72">OPEN THE CASE FILES <tspan fill="#f0b958">↘</tspan></text>
+</g>
+</svg>
