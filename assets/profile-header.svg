@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-labelledby="title desc">
+  <title id="title">Yasser Ahmed Raafat — AI systems engineer</title>
+  <desc id="desc">A dark technical banner showing the engineering path from model behavior through context, controlled tools, and verified execution.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#07121f"/>
+      <stop offset="0.55" stop-color="#0b1c2b"/>
+      <stop offset="1" stop-color="#102c36"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#56d6c5"/>
+      <stop offset="1" stop-color="#a3efc1"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#122b3b" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#0c202e" stop-opacity=".88"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#9bc7d2" stroke-opacity=".075" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect width="1280" height="360" rx="24" fill="url(#bg)"/>
+  <rect width="1280" height="360" rx="24" fill="url(#grid)"/>
+  <circle cx="1090" cy="-15" r="260" fill="#2d887f" opacity=".11"/>
+  <circle cx="1230" cy="340" r="190" fill="#7bd9bc" opacity=".06"/>
+  <path d="M0 292H1280" stroke="#70cfc1" stroke-opacity=".18"/>
+  <path d="M54 56h50M54 56v-14M1226 56h-50M1226 56v-14" stroke="#78dcca" stroke-width="2" opacity=".7"/>
+  <g font-family="Inter, Segoe UI, Arial, sans-serif">
+    <text x="74" y="82" fill="#7bdaca" font-size="13" font-weight="700" letter-spacing="3.2">AI ENGINEERING  /  MODEL QUALITY  /  SOFTWARE SYSTEMS</text>
+    <text x="72" y="158" fill="#f1f7f8" font-size="53" font-weight="750" letter-spacing="-1.6">YASSER AHMED</text>
+    <text x="72" y="215" fill="#f1f7f8" font-size="53" font-weight="750" letter-spacing="-1.6">RAAFAT</text>
+    <rect x="75" y="241" width="58" height="4" rx="2" fill="url(#accent)"/>
+    <text x="150" y="250" fill="#b8d1d7" font-size="18" font-weight="500">I engineer the systems around the model.</text>
+    <text x="75" y="282" fill="#7fa2ae" font-size="12" letter-spacing="1.8">EVALUATION  ·  CONTEXT  ·  ORCHESTRATION  ·  VERIFICATION</text>
+  </g>
+  <g transform="translate(790 69)">
+    <rect x="0" y="0" width="420" height="222" rx="18" fill="url(#panel)" stroke="#5bcdbb" stroke-opacity=".32"/>
+    <text x="26" y="30" fill="#78daca" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="2.2">AN ENGINEERING LOOP</text>
+    <g font-family="Inter, Segoe UI, Arial, sans-serif" font-size="13" font-weight="650">
+      <rect x="26" y="48" width="170" height="31" rx="8" fill="#17394a" stroke="#5bcdbb" stroke-opacity=".48"/>
+      <text x="42" y="68" fill="#e1f4f2">01 / MODEL BEHAVIOR</text>
+      <rect x="26" y="91" width="170" height="31" rx="8" fill="#17394a" stroke="#5bcdbb" stroke-opacity=".48"/>
+      <text x="42" y="111" fill="#e1f4f2">02 / RELEVANT CONTEXT</text>
+      <rect x="26" y="134" width="170" height="31" rx="8" fill="#17394a" stroke="#5bcdbb" stroke-opacity=".48"/>
+      <text x="42" y="154" fill="#e1f4f2">03 / CONTROLLED TOOLS</text>
+      <rect x="26" y="177" width="170" height="27" rx="8" fill="#17483f" stroke="#7de0b9" stroke-opacity=".7"/>
+      <text x="42" y="195" fill="#dffcf0">04 / VERIFIED RESULT</text>
+    </g>
+    <g fill="none" stroke="#73d9c5" stroke-width="1.8" opacity=".9">
+      <path d="M111 79v12m-4-4 4 4 4-4M111 122v12m-4-4 4 4 4-4M111 165v12m-4-4 4 4 4-4"/>
+    </g>
+    <g transform="translate(236 61)" fill="none" stroke="#7bdaca" stroke-width="1.4" opacity=".72">
+      <path d="M0 27 44 0 89 27 134 0"/>
+      <path d="M0 27 44 54 89 27 134 54"/>
+      <path d="M44 0v54M89 27v54M134 0v54" stroke-opacity=".45"/>
+      <circle cx="0" cy="27" r="5" fill="#7bdaca" stroke="none"/>
+      <circle cx="44" cy="0" r="5" fill="#7bdaca" stroke="none"/>
+      <circle cx="89" cy="27" r="5" fill="#7bdaca" stroke="none"/>
+      <circle cx="134" cy="0" r="5" fill="#7bdaca" stroke="none"/>
+      <circle cx="44" cy="54" r="5" fill="#7bdaca" stroke="none"/>
+      <circle cx="89" cy="81" r="5" fill="#7bdaca" stroke="none"/>
+      <circle cx="134" cy="54" r="5" fill="#7bdaca" stroke="none"/>
+    </g>
+    <text x="236" y="183" fill="#a9c7cd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="1.4">FROM OUTPUT</text>
+    <text x="236" y="199" fill="#a9c7cd" font-family="Inter, Segoe UI, Arial, sans-serif" font-size="10" letter-spacing="1.4">TO EVIDENCE</text>
+  </g>
+  <g filter="url(#glow)" opacity=".8"><circle cx="754" cy="72" r="2.5" fill="#8be6d1"/><circle cx="754" cy="289" r="2.5" fill="#8be6d1"/></g>
+</svg>
