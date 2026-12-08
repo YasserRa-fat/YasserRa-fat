@@ -1,98 +1,158 @@
 <div align="center">
-  <h1>Yasser Ahmed Raafat</h1>
-  <h3>AI Engineer — Frontier Model Evaluation &amp; Post-Training</h3>
-  <p>
-    <a href="https://yasserra-fat.github.io/Portfolio/">Portfolio</a> ·
-    <a href="https://www.linkedin.com/in/yasser-ahmed-raafat-592a2b164/">LinkedIn</a> ·
-    <a href="mailto:yasserwork123@gmail.com">Email</a>
-  </p>
-  <p><strong>5 years in software engineering · 3+ years in AI / ML / GenAI</strong></p>
+  <img src="./assets/profile-header.svg" alt="Yasser Ahmed Raafat — AI systems engineer" width="100%" />
+  <br />
+  <a href="https://yasserra-fat.github.io/Portfolio/"><img src="https://img.shields.io/badge/PORTFOLIO-0B1B28?style=for-the-badge&logo=firefoxbrowser&logoColor=79D9C8" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yasser-ahmed-raafat-592a2b164/"><img src="https://img.shields.io/badge/LINKEDIN-0B1B28?style=for-the-badge&logo=linkedin&logoColor=79D9C8" alt="LinkedIn" /></a>
+  <a href="mailto:yasserwork123@gmail.com"><img src="https://img.shields.io/badge/CONTACT-0B1B28?style=for-the-badge&logo=gmail&logoColor=79D9C8" alt="Email" /></a>
+  <br />
+  <br />
+  <img src="https://img.shields.io/badge/5_YEARS-SOFTWARE_ENGINEERING-173747?style=flat-square&labelColor=0B1B28" alt="5 years software engineering" />
+  <img src="https://img.shields.io/badge/3%2B_YEARS-AI%2FML%2FGENAI-173747?style=flat-square&labelColor=0B1B28" alt="3 plus years AI ML GenAI" />
+  <img src="https://img.shields.io/badge/2%2C000%2B-CONTRIBUTOR_NETWORK-173747?style=flat-square&labelColor=0B1B28" alt="Contributor network of 2000 plus" />
 </div>
 
-I work on the engineering that makes AI systems dependable: **evaluating model behavior, giving agents the right context, and controlling how they use tools and change software.** I care about the gap between a model producing a plausible answer and a system completing the right task—with evidence that it did.
+## The work, beyond the model
 
-My work combines frontier-model evaluation and post-training with hands-on system architecture: code intelligence, retrieval, multi-agent orchestration, MCP integrations, backend engineering, and operational automation.
+I work across **frontier-model evaluation and post-training, code-aware AI systems, and production automation**. My focus is the engineering between a model and a dependable outcome: selecting the right context, decomposing work, limiting tool authority, integrating real systems, and checking whether the result actually satisfies the task.
 
-## Current focus
+That means working at two levels: **understanding model behavior** and **engineering the surrounding system**. I am interested in the hard parts that appear after a prototype works—context quality, failure modes, state, integration boundaries, repeatability, and operational ownership.
 
-**Alignerr — Senior AI Engineer** · June 2025–Present  
-*Previously also engaged as an AI Engineer on contract from January 2025.*
+---
 
-Working across frontier-model evaluation and post-training. The engineering lens I bring is task-level behavior: instruction adherence, correctness under constraints, context use, tool-use behavior, and whether the final result satisfies the actual task—not merely whether the response sounds convincing.
+## Three areas I build in
 
-## Selected systems
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h3>01 / MODEL QUALITY</h3>
+      <p><strong>Evaluation · Post-training · Behavior</strong></p>
+      <p>Assessing whether model behavior meets the actual task: instruction adherence, correctness under constraints, context use, and tool-use expectations. The goal is not a convincing response; it is a result that holds up against explicit criteria.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>02 / CODE INTELLIGENCE</h3>
+      <p><strong>Retrieval · Dependency graphs · Agents</strong></p>
+      <p>Building toward coding systems that reason about repository structure—not just similar chunks of text. This includes symbol-aware retrieval, dependency impact, scoped context, explicit change contracts, and bounded execution.</p>
+    </td>
+    <td width="33%" valign="top">
+      <h3>03 / OPERATIONAL AI</h3>
+      <p><strong>Orchestration · Integrations · Delivery</strong></p>
+      <p>Connecting AI workflows to the systems where work happens: portals, databases, email, document stores, messaging, speech, and analytics. The product is the complete workflow, not the chat interface.</p>
+    </td>
+  </tr>
+</table>
 
-### CoreFusion — AI development environment | Private R&D
+## Selected engineering work
 
-I am developing CoreFusion around a problem that prompt-only coding tools often leave unresolved: **an agent cannot make reliable code changes if it does not understand how the repository fits together.** Finding textually similar files is not the same as understanding symbols, dependencies, and the impact of a change.
+### CoreFusion — code-aware AI development environment
 
-The system is built around a context and execution pipeline:
+<sub>PRIVATE R&D · ARCHITECTURE & EXPERIMENTATION</sub>
 
-1. **Index the project.** A `UniversalRAGIndex` built around FastAPI and SQLAlchemy brings source code and documentation into a shared retrieval layer.
-2. **Recover structure, not just text.** Symbol relationships, dependency links, and task-specific impact sets help determine which parts of the codebase matter for a change.
-3. **Plan with bounded agents.** An orchestrator decomposes work into smaller responsibilities instead of relying on one unconstrained agent to inspect, plan, edit, and validate everything.
-4. **Make change intent explicit.** Change contracts distinguish `as_is` (preserve behavior), `rename` (change identity without changing semantics), and `tweak` (intentionally alter behavior).
-5. **Keep execution inspectable.** Tool access, MCP connections, sandbox boundaries, tests, and reusable project notes are treated as parts of the workflow—not afterthoughts.
+**The problem:** a coding agent can retrieve a file that looks relevant and still miss the symbol, dependency, or downstream behavior that makes a change safe. Similarity is useful, but it is not a model of a codebase.
 
-The implementation and research span Anthropic tooling, Claude Code, OpenRouter, MCP, tool-calling models, code/document retrieval, and a Book-RAG / symbol-graph direction for preserving project knowledge.
+CoreFusion explores a more structured approach to repository understanding and agent execution:
 
-```mermaid
-flowchart TD
-    A[Engineering task] --> B[Scope and change contract]
-    B --> C[Context planner]
-    D[Source and documentation index] --> C
-    E[Symbol graph and dependency impact] --> C
-    C --> F[Orchestrator and specialist agents]
-    F --> G[Permissioned tools and sandbox]
-    G --> H[Tests, evidence and change review]
-    H -->|Insufficient context or failed check| C
+- **UniversalRAGIndex:** a shared retrieval foundation for source code and engineering documentation, built around FastAPI and SQLAlchemy.
+- **Structural context:** symbol relationships, dependency links, and task-specific impact sets to narrow context to the code that can actually matter.
+- **Change contracts:** explicit intent labels—`as_is`, `rename`, and `tweak`—to distinguish preservation, identity changes, and intentional behavior changes.
+- **Specialist orchestration:** smaller agents coordinated around bounded responsibilities rather than one agent holding the entire task and tool surface.
+- **Inspectable execution:** MCP integrations, sandbox boundaries, reusable project knowledge, and validation as parts of the workflow.
+
+The surrounding R&D includes Book-RAG, symbol-graph retrieval, context/memory design, and integrations with Claude Code, Anthropic tooling, and OpenRouter. This is an evolving private engineering project, not a claim that every research direction is a shipped feature.
+
+<p align="center">
+  <img src="./assets/engineering-loop.svg" alt="Core engineering pattern from task scoping through context retrieval, decomposition, constrained execution, and verification" width="100%" />
+</p>
+
+### AI case-operations automation — client delivery
+
+<sub>CLIENT SYSTEM · PRODUCTION WORKFLOW</sub>
+
+Designed and delivered an AI-assisted operations platform for a legal-workflow environment. It brings external case information, internal records, staff communication, and AI-assisted processing into one connected workflow.
+
+```text
+Case identifiers
+      │
+      ▼
+Scheduled portal collection ── twice daily; related incidents and reports
+      │
+      ▼
+Normalized case context ────── PostgreSQL-backed application data
+      │
+      ▼
+Task-specific AI workflows ─── model routing, tool use, orchestration
+      │
+      ├── Gmail / Google Drive / WhatsApp integrations
+      ├── Conversational interface with streamed responses (SSE)
+      ├── Image and speech capabilities (Gemini)
+      └── Case activity and operational analytics
 ```
 
-### AI operations automation — client delivery
+**Engineering scope:**
 
-Designed and implemented an AI-assisted operations platform for a legal-workflow environment. Rather than treating AI as a chat window, the system connects the records, communication channels, and operational actions that staff work across every day.
+- Automated collection from external case portals using case numbers, with twice-daily refreshes and capture of associated incidents and reports.
+- Connected Gmail, Google Drive, and WhatsApp workflows; MCP-based integrations provide structured access to external tools.
+- Orchestrated task-specific AI workflows using multiple model providers, including GPT-5 and Gemini capabilities.
+- Integrated image understanding and Gemini Flash speech-to-text / text-to-speech.
+- Built the application layer with FastAPI, PostgreSQL, a conversational interface, and Server-Sent Events for streamed output; deployed on a VPS.
 
-**Operational flow**
+The difficult part was not adding a model call. It was making collection, context, model execution, integrations, and the staff-facing workflow behave as one operational system. Client-identifying details are intentionally omitted.
 
-`Case numbers → scheduled portal collection → normalized case records → agent workflows → staff tools, chat and analytics`
+---
 
-The delivered system brings together:
+## How I approach engineering
 
-- **Case monitoring:** twice-daily collection from external case portals using case numbers, including related incidents and reports.
-- **Business integrations:** Gmail, Google Drive, and WhatsApp workflows, with MCP-based tool access.
-- **Agent orchestration:** task-specific agents and multiple model providers, including GPT-5 for reasoning workflows.
-- **Multimodal interaction:** Gemini image understanding and Gemini Flash speech-to-text / text-to-speech capabilities.
-- **Operational interface:** conversational UI, streaming responses over SSE, and case/activity analytics.
-- **Production backend:** FastAPI, PostgreSQL, and VPS deployment.
+<table>
+  <tr><th align="left">When the problem is…</th><th align="left">I focus on…</th></tr>
+  <tr><td>Agents lack the right context</td><td>Retrieval scope, symbols, dependencies, impact analysis, and durable project knowledge.</td></tr>
+  <tr><td>Agents can make unsafe or broad changes</td><td>Explicit change intent, bounded roles, permissioned tools, and sandboxed execution.</td></tr>
+  <tr><td>Model output looks right but may be wrong</td><td>Task-level criteria, failure analysis, deterministic checks, and evidence.</td></tr>
+  <tr><td>A prototype has to become an operational product</td><td>Data flow, integrations, state, access boundaries, observability, and deployment.</td></tr>
+</table>
 
-The key engineering work was making the pieces operate as one workflow: collect external information, turn it into usable context, run the appropriate AI steps, and return results through the systems people already use. Client-identifying information is intentionally excluded.
+## Technical toolkit
 
-## Engineering principles
+**AI & model systems**  
+<img src="https://img.shields.io/badge/Model_Evaluation-173747?style=flat-square" alt="Model evaluation" />
+<img src="https://img.shields.io/badge/Post--Training-173747?style=flat-square" alt="Post-training" />
+<img src="https://img.shields.io/badge/RAG_%26_Retrieval-173747?style=flat-square" alt="RAG and retrieval" />
+<img src="https://img.shields.io/badge/Agent_Orchestration-173747?style=flat-square" alt="Agent orchestration" />
+<img src="https://img.shields.io/badge/MCP-173747?style=flat-square" alt="MCP" />
+<img src="https://img.shields.io/badge/Tool_Use-173747?style=flat-square" alt="Tool use" />
 
-| Problem | Design response |
-|---|---|
-| An agent sees too much or misses relevant code | Retrieve against symbols, dependencies, documentation, and task-specific impact—not embeddings alone. |
-| A model is given broad, ambiguous authority | Decompose work into bounded agents, explicit change contracts, and permissioned tools. |
-| A successful-looking response hides a bad result | Define task criteria, inspect failure modes, and verify outputs with tests or other concrete evidence. |
-| A demo works but cannot be operated | Design integrations, data flow, access boundaries, observability, and deployment as part of the product. |
+**Languages & application engineering**  
+<img src="https://img.shields.io/badge/Python-173747?style=flat-square&logo=python&logoColor=79D9C8" alt="Python" />
+<img src="https://img.shields.io/badge/TypeScript-173747?style=flat-square&logo=typescript&logoColor=79D9C8" alt="TypeScript" />
+<img src="https://img.shields.io/badge/JavaScript-173747?style=flat-square&logo=javascript&logoColor=79D9C8" alt="JavaScript" />
+<img src="https://img.shields.io/badge/Java-173747?style=flat-square&logo=openjdk&logoColor=79D9C8" alt="Java" />
+<img src="https://img.shields.io/badge/SQL-173747?style=flat-square&logo=postgresql&logoColor=79D9C8" alt="SQL" />
+<img src="https://img.shields.io/badge/FastAPI-173747?style=flat-square&logo=fastapi&logoColor=79D9C8" alt="FastAPI" />
+<img src="https://img.shields.io/badge/Spring_Boot-173747?style=flat-square&logo=springboot&logoColor=79D9C8" alt="Spring Boot" />
+<img src="https://img.shields.io/badge/Node.js-173747?style=flat-square&logo=nodedotjs&logoColor=79D9C8" alt="Node.js" />
 
-## Technical range
+**Data & infrastructure**  
+<img src="https://img.shields.io/badge/PostgreSQL-173747?style=flat-square&logo=postgresql&logoColor=79D9C8" alt="PostgreSQL" />
+<img src="https://img.shields.io/badge/MySQL-173747?style=flat-square&logo=mysql&logoColor=79D9C8" alt="MySQL" />
+<img src="https://img.shields.io/badge/MongoDB-173747?style=flat-square&logo=mongodb&logoColor=79D9C8" alt="MongoDB" />
+<img src="https://img.shields.io/badge/Redis-173747?style=flat-square&logo=redis&logoColor=79D9C8" alt="Redis" />
+<img src="https://img.shields.io/badge/PySpark-173747?style=flat-square&logo=apachespark&logoColor=79D9C8" alt="PySpark" />
+<img src="https://img.shields.io/badge/Databricks-173747?style=flat-square&logo=databricks&logoColor=79D9C8" alt="Databricks" />
+<img src="https://img.shields.io/badge/Linux_%2F_VPS-173747?style=flat-square&logo=linux&logoColor=79D9C8" alt="Linux and VPS" />
 
-- **AI systems:** frontier-model evaluation, post-training, LLM applications, RAG, context engineering, multi-agent orchestration, MCP, tool calling, multimodal APIs
-- **Languages:** Python, TypeScript, JavaScript, Java, SQL
-- **Backend:** FastAPI, Spring Boot, Node.js, NestJS, REST, Server-Sent Events
-- **Data:** PostgreSQL, MySQL, MongoDB, Redis, PySpark, Databricks
-- **Infrastructure & analytics:** Linux, VPS deployment, API integrations, Power BI
+## Leadership & credentials
 
-## Engineering leadership
+- **G2i:** led engineering delivery across a contributor network of **2,000+**.
+- **Independent engineering:** architecture and delivery across backend systems, integrations, AI automation, and product engineering with a team of software engineers.
+- **Redis Certified Developer** · 2024.
+- **HackerRank:** Software Engineer, Software Engineer Intern, SQL Advanced, and SQL Intermediate certifications.
 
-- **G2i:** Led a contributor network of 2,000+ software engineers.
-- **Independent client engineering:** Architecture and delivery of software and AI automation with a team of engineers.
+---
 
-## Connect
-
-I’m interested in technically demanding work at the intersection of model quality and real software systems: evaluation and post-training, code-aware AI tooling, agentic automation, and long-running engineering partnerships.
-
-- [Portfolio](https://yasserra-fat.github.io/Portfolio/)
-- [LinkedIn](https://www.linkedin.com/in/yasser-ahmed-raafat-592a2b164/)
-- [Email](mailto:yasserwork123@gmail.com)
+<div align="center">
+  <h3>Interested in the difficult parts of making AI work.</h3>
+  <p>Frontier-model evaluation · Post-training · Code-aware agents · AI automation · Systems architecture</p>
+  <a href="https://yasserra-fat.github.io/Portfolio/">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/yasser-ahmed-raafat-592a2b164/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:yasserwork123@gmail.com">Email</a>
+  <br /><br />
+  <sub>Building systems where model capability meets engineering discipline.</sub>
+</div>
