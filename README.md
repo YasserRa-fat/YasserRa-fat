@@ -5,8 +5,6 @@
   &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/yasser-ahmed-raafat-592a2b164/">LINKEDIN ↗</a>
   &nbsp; / &nbsp;
-  <a href="https://github.com/YasserRa-fat">GITHUB ↗</a>
-  &nbsp; / &nbsp;
   <a href="mailto:yasserwork123@gmail.com">CONTACT ↗</a>
 </div>
 
